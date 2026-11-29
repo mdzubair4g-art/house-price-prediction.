@@ -28,8 +28,12 @@ Model artifacts and measured metrics are written to `artifacts/`. Never report a
 ## Google Colab
 Open `notebooks/House_Price_Prediction.ipynb` in Colab and run cells from top to bottom. The notebook downloads data, explores, cleans, trains and evaluates.
 
-## Streamlit Community Cloud
-Create a new app at https://share.streamlit.io/; select this GitHub repository, branch `main`, and main file `app.py`. The first startup requires network access to the dataset mirror so the model can train. Hosting is separate from GitHub Pages.
+## Live deployment
+**Streamlit app:** https://mdzubair4g-art-house-price-prediction--app-n7z2uq.streamlit.app/
+
+The app is deployed on Streamlit Community Cloud from this repository (`main` branch, `app.py`). The owner has confirmed that the app opens and returns a prediction from the interface.
+
+To manage or redeploy it, visit https://share.streamlit.io/. The first startup requires network access to the dataset mirror so the model can train. Hosting is separate from GitHub Pages.
 
 ## Limitations
 The model omits property age, floor, amenities, building quality, legal status and current market conditions. Test R² is not a guarantee of an individual prediction. Use only as an educational estimate, not as the sole basis for a purchase or loan.
@@ -37,6 +41,6 @@ The model omits property age, floor, amenities, building quality, legal status a
 ## Internship checklist
 - [ ] Run notebook in Colab.
 - [ ] Train locally and inspect measured test metrics.
-- [ ] Test multiple inputs in Streamlit.
-- [ ] Deploy the Streamlit app and add the live URL.
+- [x] Open the deployed Streamlit app and confirm a prediction is returned (owner-tested).
+- [x] Deploy the Streamlit app and add the live URL.
 - [ ] Submit GitHub and LinkedIn links.
